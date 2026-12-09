@@ -1009,3 +1009,4 @@ dc1471b89e0df835357e4e352d9a849bef8acf876858b137d2a717af8915888e	108791	fedora45
 22b0d041b112ddc2b4aa58fe9b83eab4d33399011e7260768362a2d78127f022	2588506	fedora45--zstd-1.6.0-1.fc45.src.rpm	bucket-levitateos-1-2	levitateos-1
 9d348d13a922d5e36902cda21fddeb08480905ace4b37aa4de33fa5d314075d4	976788	fedora45--zvbi-0.2.46-1.fc45.src.rpm	bucket-levitateos-1-2	levitateos-1
 43ac4e26fac8858b5d83c291420433dbdaaeefaf31480d77da0d6cf36af94e87	887735	fedora45--zxing-cpp-2.2.1-9.fc45.src.rpm	bucket-levitateos-1-2	levitateos-1
+2706ea48e79202ed9b65de908b2d7796398065ae08078eb32878cf8ae6ed9641	8381952	build--levitate-build-9273e2f84aed.tar	bucket-levitateos-1	levitateos-1
