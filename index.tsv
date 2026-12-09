@@ -1010,3 +1010,12 @@ dc1471b89e0df835357e4e352d9a849bef8acf876858b137d2a717af8915888e	108791	fedora45
 9d348d13a922d5e36902cda21fddeb08480905ace4b37aa4de33fa5d314075d4	976788	fedora45--zvbi-0.2.46-1.fc45.src.rpm	bucket-levitateos-1-2	levitateos-1
 43ac4e26fac8858b5d83c291420433dbdaaeefaf31480d77da0d6cf36af94e87	887735	fedora45--zxing-cpp-2.2.1-9.fc45.src.rpm	bucket-levitateos-1-2	levitateos-1
 2706ea48e79202ed9b65de908b2d7796398065ae08078eb32878cf8ae6ed9641	8381952	build--levitate-build-9273e2f84aed.tar	bucket-levitateos-1	levitateos-1
+4e9f10ca53f0fbaddb0e599c4d7c9bec28cace57caa33472c3402d30ce41651a	8382464	build--levitate-build-2ad3994b4314.tar	bucket-levitateos-1	levitateos-1
+f7780dba34cce78df77c9bed760c1bd2029cdf9715f32600755960c9c109c91e	83548	fedora45--accounts-qml-module-0.7.20231216.05e79eb-9.fc45.src.rpm	bucket-levitateos-1	levitateos-1
+4c35268826a2d3a1b558ba5fa94ba658f43cae756351f6f8ac798895bd0002f9	63654	fedora45--aribb24-1.0.3.20160216git5e9be27-6.fc45.src.rpm	bucket-levitateos-1	levitateos-1
+96845b3e83c607ae177969a86479236c828c8b3b43eb1eb4859956a635b4b310	1163353	fedora45--avahi-0.9.rc2-9.fc45.src.rpm	bucket-levitateos-1	levitateos-1
+4a79e57e067e89623bac536aa7e4c4a0e15215e4809aef05b63d3145c8573902	1424854	fedora45--flatpak-1.19.0.really1.18.6-1.fc45.src.rpm	bucket-levitateos-1	levitateos-1
+148b652a5db30181136f0e843c3a3e145d63745704ddcead08cc68a0dfb826fe	7242910	fedora45--libcupsfilters-2.2.1.20261125.c13d9e8-1.fc45.src.rpm	bucket-levitateos-1-2	levitateos-1
+8174120cd59a655663a44513a985c63da63eba8e7f3c0ac061037bafae209a91	252237	fedora45--poly2tri-0.0.20130501hg26242d0aa7b8-8.fc45.src.rpm	bucket-levitateos-1-2	levitateos-1
+76fc47f50765b6636c140786b290bcdd99cf7ef2ec4b9d6c0df2d52faf1efb62	311104	fedora45--signon-8.60.20240205.c8ad982-6.fc45.src.rpm	bucket-levitateos-1-2	levitateos-1
+3b19f07abc9358c66598a12092378dba354918c25cd111ce3532bc0e4f2e795c	60592	fedora45--signon-plugin-oauth2-0.25.20231216.fab6988-8.fc45.src.rpm	bucket-levitateos-1-2	levitateos-1
