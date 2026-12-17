@@ -2651,3 +2651,4 @@ f2a5001a47585e01c947b8b25edb708d6aaad848b52a42128a4edd7fd40748eb	1153024	alpine3
 00c1001c8bd9844d234c6a6dfa5fa36ce15204c195463da1cc45c3de61d360e8	95232	alpine3.25--yajl-2.1.0-r9-1c89c94632dd.src.tar	bucket-acornos-2	acornos-2
 b45e4f866e8244e595b70edf7b445f19f15d2d7405acfe1ca6401e2cea29bd27	1138176	alpine3.25--zip-3.0-r13-14226268fa7d.src.tar	bucket-acornos-2	acornos-2
 80f6b137711f21188574f93640fa7fecf506d64b0cd8402f4f11259d56a86bb0	1017344	alpine3.25--zxing-cpp-2.3.0-r3-b1e58a7051a8.src.tar	bucket-acornos-2	acornos-2
+6232f8065883a9249fd97729809ab0f095b7388eb3447c88350c1da1bd2da93b	11241472	build--levitate-build-a2adf1630848.tar	bucket-levitateos-3	levitateos-3
