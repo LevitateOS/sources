@@ -2673,3 +2673,9 @@ b79011564f6e9b9a60499b9837a636c824999d82ffae9ad57d052ab098bee4cc	8424672	fedora4
 cb8c616a9a6c28b95ba04b08b40dc3c8c982e63769cf1092d3b4753d874722b3	219905	fedora45--upower-1.91.6-1.fc45.src.rpm	bucket-levitateos-4	levitateos-4
 11c2286a536387a6d66e0b9d8eb01c43a3e4e93a51edf06d2bf5baf2dc976b2f	238995	fedora45--which-2.26-1.fc45.src.rpm	bucket-levitateos-4	levitateos-4
 0c47ec294cb28963a5e8bae81aafaee455959938e572beaeb77759523b1bfd82	1304413	fedora45--xdg-desktop-portal-1.22.2-1.fc45.src.rpm	bucket-levitateos-4	levitateos-4
+9d7f704852de64d324b3583de3c639762895dfb4a00ef788a7109ac6591e340b	155608740	kernel--linux-6.18.68.tar.xz	bucket-emberos-2	emberos-2
+6a881aac1e663d9bbe22142c31bda3be8fb73e1cec6caf5f7058011bde30c1f0	11252736	build--levitate-build-3defbd54b730.tar	bucket-emberos-2	emberos-2
+5b7b892ccb6801c104f2e464f563ad3a21dbfd15770c18523fbc078f7e7e659e	1484739	rocky10.3--dbus-1.14.10-6.el10_3.1.src.rpm	bucket-emberos-2	emberos-2
+1ed60966b647ce4aed7407a00bbbed3bd92f3dcde8451807dae306359fb85a2c	905124	rocky10.3--expat-2.7.3-2.el10_3.11.src.rpm	bucket-emberos-2	emberos-2
+2ba1093bf643419cf7fdd0ebf8334513e10d21eabb6bc4b3c732db135b27b045	21600054	rocky10.3--glibc-2.39-147.el10_3.3.src.rpm	bucket-emberos-2	emberos-2
+2cb137ae35fd8eb5476a4ac98ecddc972e08626ad29637d9f2c379e9d5f2a2b6	1959322	rocky10.3--shadow-utils-4.15.0-13.el10_3.1.src.rpm	bucket-emberos-2	emberos-2
