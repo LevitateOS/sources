@@ -2679,3 +2679,5 @@ cb8c616a9a6c28b95ba04b08b40dc3c8c982e63769cf1092d3b4753d874722b3	219905	fedora45
 1ed60966b647ce4aed7407a00bbbed3bd92f3dcde8451807dae306359fb85a2c	905124	rocky10.3--expat-2.7.3-2.el10_3.11.src.rpm	bucket-emberos-2	emberos-2
 2ba1093bf643419cf7fdd0ebf8334513e10d21eabb6bc4b3c732db135b27b045	21600054	rocky10.3--glibc-2.39-147.el10_3.3.src.rpm	bucket-emberos-2	emberos-2
 2cb137ae35fd8eb5476a4ac98ecddc972e08626ad29637d9f2c379e9d5f2a2b6	1959322	rocky10.3--shadow-utils-4.15.0-13.el10_3.1.src.rpm	bucket-emberos-2	emberos-2
+92226180b2aebb92a50e71842f84d94d032ac5bbca38adbb9fd975ddeba4c31c	155618100	kernel--linux-6.18.70.tar.xz	bucket-emberos-3	emberos-3
+c4622dd240d784870a60bc1331532023500d4ea0c0ddbb77e921d050c580a9cc	11260416	build--levitate-build-c0f734b9508b.tar	bucket-emberos-3	emberos-3
