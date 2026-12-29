@@ -2704,3 +2704,15 @@ a0d1199d3c4beac5072f345c776e13ecf8dd59724c6b0ba7e3c3b38a21862e8a	1411129	fedora4
 57544fdbb5f91be50fdc89025a872e1ff307d9606cfbcfebce6e65b7e8422b2f	266193445	fedora45--rust-1.100.1-1.fc45.src.rpm	bucket-levitateos-5	levitateos-5
 f11549d8f1461bb89b236d75ecaeec629aa34615d6af999c372bee1ed60d417e	3073924	fedora45--strace-7.4-1.fc45.src.rpm	bucket-levitateos-5	levitateos-5
 31479ee0c8c0628b01a00a1a1afff29cdfb062f9ab63a56e8c3af880c1b75d0a	2255319	fedora45--tesseract-5.5.6-1.fc45.src.rpm	bucket-levitateos-5	levitateos-5
+34f9ea6ff8636f2c9241153b9114eefa9e65674a45318ae1ef95bb5f31c53bb2	2695723	recipe--busybox-static-busybox-1.38.0.tar.bz2	bucket-levitateos-6	levitateos-6
+be601da23e0cd6d3de4894a236b2c87daa87e349518fa7a342b92ce5142fd3a2	6027857920	git--WebKit-98ba51559772.tar.part-01,git--WebKit-98ba51559772.tar.part-02,git--WebKit-98ba51559772.tar.part-03,git--WebKit-98ba51559772.tar.part-04	bucket-levitateos-6	levitateos-6
+3afefdb1b96d67be786ff049c6f2d64141f45efee4ea88de62948833329f3948	542238720	git--bun-9749a871ac9f.tar	bucket-levitateos-6	levitateos-6
+f094ab851490cf5af44e2853c92abd05f27c09b6f88c0db17f668077d2f3ff8b	250439680	git--boringssl-3b0ec9f1c48f.tar	bucket-levitateos-6	levitateos-6
+06fa63ecb521048f8082f12ad988f6b678d90cbd88aafce24cbc94902b191d99	28162455	recipe--bun-icu4c-79.1.tgz	bucket-levitateos-6	levitateos-6
+b6f0eee232aabfcaf5f55cce185d62f5abb598d231f54ce80f91db52bedbb196	5795840	git--ls-qpack-91567706c41c.tar	bucket-levitateos-6	levitateos-6
+1fc6e1b3e317e1d517dbc8009e93fe916b7623c682f550ff4160f44199a8e047	7106560	git--lsquic-f52c00172e04.tar	bucket-levitateos-6	levitateos-6
+7e8581d75fe6fa37e8ca8634964f82a88bfe5ed3cf063dac3a26cf2b8af9ae19	12776448	build--levitate-build-9f3fe7c5c568.tar	bucket-levitateos-6	levitateos-6
+dc6b96ebb0820c4afed919820aa3ab69d992a26a02f24d31eef9d3053b4da057	8808908	fedora45--git-2.98.0-1.fc45.src.rpm	bucket-levitateos-6	levitateos-6
+cdadfdf8f3a87b2692fe327f85d42f77d106dcdf456eea01c420891d9c9d428b	171976	fedora45--librabbitmq-0.18.2-1.fc45.src.rpm	bucket-levitateos-6	levitateos-6
+6d75985c2cb9d2e5661a3cd9a9a58394858747bf2c9f9cb72f4ea28a962964c3	120286556	fedora45--nodejs26-26.15.1-1.fc45.src.rpm	bucket-levitateos-6	levitateos-6
+68b13d2d9639c78928bda5f9c7bb43fef85833181cde38b3e098f6024319253c	2206213	fedora45--ostree-2026.8-1.fc45.src.rpm	bucket-levitateos-6	levitateos-6
