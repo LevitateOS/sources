@@ -2754,3 +2754,8 @@ f0cc07f20e7203f09098fe3cecc753fd19eea5787229f7cf11d33228b8ad042d	91268	rocky10.3
 2ec1818148f38781cd981fcbd8b108b2f92ac613b9d6170e90509281314127cf	1472224	rocky10.3--unzip-6.0-69.el10.src.rpm	bucket-emberos-5	emberos-5
 0704505594e7e40b3fb5be1aab1dfa2f768a16cad932480a6fc88459a8d6bcf0	5241663	rocky10.3--wget-1.24.5-8.el10_2.src.rpm	bucket-emberos-5	emberos-5
 f475cd26eb10bb22669201cb4c7e0430f45529992de40f0e4e2a36f6804ede37	1151522	rocky10.3--zip-3.0-45.el10.src.rpm	bucket-emberos-5	emberos-5
+3be449156057962ed275a583b3e215771cd6df447a3c3ec33c5d206ae7fad043	12809216	build--levitate-build-dd2175085c58.tar	bucket-levitateos-7	levitateos-7
+ef20b882972179678f76c594ad3b9765c46b37596d3a1b235c4888ad473202da	57232687	fedora45--fips-provider-1.5.5-1.fc45.src.rpm	bucket-levitateos-7	levitateos-7
+bbf37011ad2abf8f67eef385fdf2afe6b28d9e7c72aea672e6283711c20da726	13004943	fedora45--libvpl-2.18.0-1.fc45.src.rpm	bucket-levitateos-7	levitateos-7
+9417f9dada12e4488fbe8f430a8aff91988d36a2a9ae8ead1c88b62db7244eec	92369827	fedora45--mesa-26.3.3-1.fc45.src.rpm	bucket-levitateos-7	levitateos-7
+238a5128499a87ce9e4fbf65da61773f9ddee242f67423bee7b8586996fa9bc2	2566303	fedora45--zlib-ng-2.3.3-7.fc45.src.rpm	bucket-levitateos-7	levitateos-7
